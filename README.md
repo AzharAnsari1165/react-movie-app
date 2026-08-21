@@ -344,14 +344,7 @@ npm run preview # Preview production build
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
-
-## 👨‍💻 Author
-
-**Sarfaraz Stark**
-
-- GitHub: [@sarfarazstark](https://github.com/sarfarazstark)
-- Repository: [react-movie](https://github.com/sarfarazstark/react-movie)
+This project is open source and available under the [MIT License](LICENSE)
 
 ---
 
